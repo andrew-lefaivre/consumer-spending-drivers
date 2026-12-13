@@ -120,4 +120,4 @@ Script 01 installs any missing packages and pulls data from FRED, so it needs an
 
 ## License and data use
 
-Code in this repository is available under the MIT License (add a `LICENSE` file if you want this). Data is from public sources listed above, and each source's terms apply.
+Code in this repository is available under the MIT License. Data is from public sources listed above, and each source's terms apply.
